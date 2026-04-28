@@ -1,0 +1,188 @@
+{
+  "days": [
+    {
+      "id": 1,
+      "date": "2026-05-18",
+      "title": "Arrivo a Edimburgo",
+      "base": "Edimburgo",
+      "driving_km": 0,
+      "driving_hours": 0,
+      "activities": [
+        {
+          "name": "Passeggiata Old Town",
+          "type": "città",
+          "lat": 55.949,
+          "lng": -3.191,
+          "duration_hours": 2,
+          "tags": ["città"]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "date": "2026-05-19",
+      "title": "Castello, Mary King's Close, Museo Nazionale",
+      "base": "Edimburgo",
+      "driving_km": 0,
+      "driving_hours": 0,
+      "activities": [
+        {
+          "name": "Castello di Edimburgo",
+          "type": "castello",
+          "lat": 55.9486,
+          "lng": -3.1999,
+          "duration_hours": 2.5,
+          "tags": ["castello","città"]
+        },
+        {
+          "name": "The Real Mary King's Close",
+          "type": "città",
+          "lat": 55.9494,
+          "lng": -3.1903,
+          "duration_hours": 1,
+          "tags": ["città"]
+        },
+        {
+          "name": "Museo Nazionale di Scozia",
+          "type": "museo",
+          "lat": 55.9475,
+          "lng": -3.1899,
+          "duration_hours": 2,
+          "tags": ["museo","città"]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "date": "2026-05-20",
+      "title": "Edimburgo → Glencoe → Fort William",
+      "base": "Fort William",
+      "driving_km": 230,
+      "driving_hours": 4,
+      "activities": [
+        {
+          "name": "Valle di Glencoe",
+          "type": "natura",
+          "lat": 56.6833,
+          "lng": -5.1023,
+          "duration_hours": 2,
+          "tags": ["natura","trekking"]
+        },
+        {
+          "name": "Fort William",
+          "type": "città",
+          "lat": 56.8198,
+          "lng": -5.1052,
+          "duration_hours": 1,
+          "tags": ["città"]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "date": "2026-05-21",
+      "title": "Fort William → Loch Ness → Eilean Donan → Skye",
+      "base": "Portree",
+      "driving_km": 260,
+      "driving_hours": 5,
+      "activities": [
+        {
+          "name": "Loch Ness",
+          "type": "natura",
+          "lat": 57.3229,
+          "lng": -4.4244,
+          "duration_hours": 1.5,
+          "tags": ["natura"]
+        },
+        {
+          "name": "Castello di Eilean Donan",
+          "type": "castello",
+          "lat": 57.2736,
+          "lng": -5.5162,
+          "duration_hours": 1.5,
+          "tags": ["castello","natura"]
+        },
+        {
+          "name": "Portree",
+          "type": "città",
+          "lat": 57.4125,
+          "lng": -6.1943,
+          "duration_hours": 1,
+          "tags": ["città"]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "date": "2026-05-22",
+      "title": "Fairy Pools e costa ovest",
+      "base": "Portree",
+      "driving_km": 120,
+      "driving_hours": 2.5,
+      "activities": [
+        {
+          "name": "Fairy Pools",
+          "type": "natura",
+          "lat": 57.2504,
+          "lng": -6.2730,
+          "duration_hours": 3,
+          "tags": ["natura","trekking"]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "date": "2026-05-23",
+      "title": "Old Man of Storr e nord di Skye",
+      "base": "Portree",
+      "driving_km": 100,
+      "driving_hours": 2,
+      "activities": [
+        {
+          "name": "Old Man of Storr",
+          "type": "natura",
+          "lat": 57.5072,
+          "lng": -6.1726,
+          "duration_hours": 3,
+          "tags": ["natura","trekking"]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "date": "2026-05-24",
+      "title": "Skye → Glencoe → rientro verso Edimburgo",
+      "base": "Edimburgo",
+      "driving_km": 350,
+      "driving_hours": 6,
+      "activities": [
+        {
+          "name": "Soste panoramiche Glencoe",
+          "type": "natura",
+          "lat": 56.6833,
+          "lng": -5.1023,
+          "duration_hours": 1.5,
+          "tags": ["natura"]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "date": "2026-05-25",
+      "title": "Edimburgo e partenza",
+      "base": "Edimburgo",
+      "driving_km": 0,
+      "driving_hours": 0,
+      "activities": [
+        {
+          "name": "Ultima passeggiata in città",
+          "type": "città",
+          "lat": 55.949,
+          "lng": -3.191,
+          "duration_hours": 2,
+          "tags": ["città"]
+        }
+      ]
+    }
+  ]
+}
