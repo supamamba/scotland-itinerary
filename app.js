@@ -3,7 +3,7 @@ let markersLayer;
 let itineraryData = null;
 
 async function loadData() {
-  const res = await fetch("data/itinerary.json");
+  const res = await fetch("itinerary.json");
   itineraryData = await res.json();
 }
 
